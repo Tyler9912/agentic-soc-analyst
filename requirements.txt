@@ -1,0 +1,4 @@
+﻿openai
+colorama
+azure-identity
+azure-monitor-query
